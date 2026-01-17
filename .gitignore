@@ -1,0 +1,15 @@
+# XAMPP / PHP
+*.log
+
+# Environment / secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+
+# Database dumps (optional)
+*.sql
